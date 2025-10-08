@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Calculadora Científica</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/mathjs@13.0.0/lib/browser/math.js"></script>
+</head>
+<body>
+  <img src="fateclogo.png" alt="Imagem Da Logo da Fatec" class="imagem-topo-esquerdo">
+
+  <div class="calculator" role="application" aria-label="Calculadora Científica">
+    <input 
+      type="text" 
+      id="display" 
+      disabled 
+      aria-label="Display da calculadora"
+    />
+
+    <div class="buttons">
+      <button type="button" class="clear" onclick="clearDisplay()">C</button>
+      <button type="button" class="operator" onclick="backspace()">←</button>
+      <button type="button" class="operator" onclick="insert('(')">(</button>
+      <button type="button" class="operator" onclick="insert(')')">)</button>
+
+      <button type="button" class="operator" onclick="insert('sqrt(')">√</button>
+      <button type="button" class="operator" onclick="insert('^')">^</button>
+      <button type="button" class="operator" onclick="insert('log10(')">log</button>
+      <button type="button" class="operator" onclick="insert('log(')">ln</button>
+
+      <button type="button" onclick="insert('7')">7</button>
+      <button type="button" onclick="insert('8')">8</button>
+      <button type="button" onclick="insert('9')">9</button>
+      <button type="button" class="operator" onclick="insert('/')">÷</button>
+
+      <button type="button" onclick="insert('4')">4</button>
+      <button type="button" onclick="insert('5')">5</button>
+      <button type="button" onclick="insert('6')">6</button>
+      <button type="button" class="operator" onclick="insert('*')">×</button>
+
+      <button type="button" onclick="insert('1')">1</button>
+      <button type="button" onclick="insert('2')">2</button>
+      <button type="button" onclick="insert('3')">3</button>
+      <button type="button" class="operator" onclick="insert('-')">−</button>
+
+      <button type="button" onclick="insert('0')">0</button>
+      <button type="button" onclick="insert('.')">.</button>
+      <button type="button" class="equals" onclick="calculate()">=</button>
+      <button type="button" class="operator" onclick="insert('+')">+</button>
+
+      <button type="button" class="operator" onclick="insert('sin(')">sen</button>
+      <button type="button" class="operator" onclick="insert('cos(')">cos</button>
+      <button type="button" class="operator" onclick="insert('tan(')">tan</button>
+      <button type="button" class="operator" onclick="insert('exp(')">eˣ</button>
+
+      <button type="button" class="operator" onclick="insert('pi')">π</button>
+      <button type="button" class="operator" onclick="insert('e')">e</button>
+      <button type="button" class="operator" onclick="factorial()">x!</button>
+      <button type="button" class="operator" onclick="random()">Rand</button>
+
+      <button type="button" id="modeBtn" onclick="toggleDegRad()">Deg</button>
+      <button type="button" class="operator" onclick="insert('sinh(')">sinh</button>
+      <button type="button" class="operator" onclick="insert('cosh(')">cosh</button>
+      <button type="button" class="operator" onclick="insert('tanh(')">tanh</button>
+    </div>
+  </div>
+
+  <script src="calculadora2.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
